@@ -3,4 +3,4 @@ A wireless, keyboard-like device with a small display used for a variety of cust
 
 Currently a **W.I.P.** and has no working build for now. Development is going relatively smoothly and I hope to get it done and built in time for Hackclub Crossroads!
 
-Made using EasyEDA Pro
+Made using EasyEDA Pro (not sponsor, dw)
